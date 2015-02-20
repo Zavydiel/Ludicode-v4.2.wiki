@@ -7,3 +7,9 @@
 
 * POST
  * **/users** : Crée l'utilisateur passé en paramètres de la requête POST.
+
+## Table de la BDD Associée
+``
+
+## Code Source
+[https://github.com/Zavydiel/Ludicode-v4.2/blob/master/src/main/java/fr/iutinfo/resources/UserResource.java](UserResource.java)
