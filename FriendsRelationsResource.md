@@ -10,4 +10,4 @@
 
 
 ## Source code
-[FriendsRelationsResource](https://github.com/Zavydiel/Ludicode-v4.2/blob/master/src/main/java/fr/iutinfo/resources/FriendsRelationsResource.java)
+[FriendsRelationsResource.java](https://github.com/Zavydiel/Ludicode-v4.2/blob/master/src/main/java/fr/iutinfo/resources/FriendsRelationsResource.java)
