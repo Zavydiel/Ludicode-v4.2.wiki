@@ -3,6 +3,7 @@
 ## Liste des URL Ressource
 * GET
  * **/levels** : Renvoie la liste des niveaux enregistrés dans la base de donnée
+ * **/levels/{id}** : Renvoie le niveau d'identifiant "{id}"
 
 
 ## Table de la BDD Associée
