@@ -6,7 +6,8 @@
  * **/users/{id}** : Renvoie les informations de l'utilisateur d'identifiant "id" POST /users : crée l'utilisateur passé en paramètre
 
 * POST
- * **/users** : Crée l'utilisateur passé en paramètres de la requête POST.
+ * **/users/register** : Enregistre l'utilisateur passé en paramètre de la requête POST 
+ * **/users/login** : Log l'utilisateur passé en paramètre (vérifie mdp/pseudo)
 
 ## Table de la BDD Associée
 `create table users (id integer primary key autoincrement, name varchar(100))`
