@@ -1,0 +1,18 @@
+# InstructionResource
+
+## Liste des url ressources
+* GET 
+ * **/instructions** : Renvoie la liste des instructions
+ * **/instructions/{id}** : Renvoie les informations de relative a l'instruction d'id "id"
+
+## Table de la BDD Associée
+`create table blocks (id integer primary key autoincrement, name varchar(100), code text, color integer, block integer)`
+* name : Nom de l'instruction
+* code : Code de l'instruction en javascript
+* color : Teinte de l'instruction (entre 0 et 255)
+* block : 1 si l'instruction doit être suivie d'un bloque d'instruction (Ex : les conditions, les boucles...)
+* TODO : 
+ * Voir pour un système de balise permettant de définir des champs éditables dans le nom de l'instruction
+
+## Code Source
+[InstructionResource.java](https://github.com/Zavydiel/Ludicode-v4.2/blob/master/src/main/java/fr/iutinfo/resources/InstructionResource.java)
