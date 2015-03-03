@@ -7,3 +7,4 @@ Welcome to the Ludicode-v4.2 wiki!
 - [UserResource](UserResource)
 - [FriendsRelationsResource](FriendsRelationsResource)
 - [LevelResource](LevelResource)
+- [InstructionResource](InstructionResource)
