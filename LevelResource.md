@@ -7,7 +7,22 @@
 
 
 ## Table de la BDD Associée
-`create table levels (id integer primary key autoincrement, name varchar(100), content text, author text);`
+`create table levels (id integer primary key autoincrement, name varchar(100), content text, commands text, max_commands integer, author text);`
+* content : Tableau à deux dimensions représentant la grille du niveau (cf plus bas)
+* commands : Tableau avec les identifiants des commandes autorisées pour résoudre le niveau
+* max_commands : Nombre maximum de commande pour résoudre le niveau
+* Idées : 
+  * Clé étrangère sur users(id) pour author ? Permet de voir le profil du créateur (+ ces autres créations) mais oblige a être inscrit pour créer des niveaux.
+  * Champs description du niveau ?
+  * Champs solution (code js pour résoudre le niveau) ?
+
+
+## Format de la grille
+* Tableau a deux dimensions d'entiers : 
+  * **0** : Case vide (gris)
+  * **1** : Mur (noir)
+  * **2** : Départ (triangle rouge)
+  * **3** : Arrivée (jaune)
 
 
 ## Source code
