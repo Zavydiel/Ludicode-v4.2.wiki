@@ -6,7 +6,7 @@
  * **/instructions/{id}** : Renvoie les informations de relative a l'instruction d'id "id"
 
 ## Table de la BDD Associée
-`create table blocks (id integer primary key autoincrement, name varchar(100), code text, color integer, block integer)`
+`create table instructions (id integer primary key autoincrement, name varchar(100), code text, color integer, block integer)`
 * name : Nom de l'instruction
 * code : Code de l'instruction en javascript
 * color : Teinte de l'instruction (entre 0 et 255)
