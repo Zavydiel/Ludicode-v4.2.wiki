@@ -19,10 +19,10 @@
 
 ## Format de la grille
 * Tableau a deux dimensions d'entiers : 
-  * **0** : Case vide (gris)
-  * **1** : Mur (noir)
-  * **2** : Départ (triangle rouge)
-  * **3** : Arrivée (jaune)
+  * **0** : Case vide (#EEEEEE)
+  * **1** : Mur (#222222)
+  * **2** : Départ (#FF0000)
+  * **3** : Arrivée (#FFFF00)
 
 
 ## Source code
