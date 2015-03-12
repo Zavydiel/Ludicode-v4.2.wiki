@@ -10,7 +10,10 @@
 * name : Nom de l'instruction
 * code : Code de l'instruction en javascript
 * color : Teinte de l'instruction (entre 0 et 255)
-* block : 1 si l'instruction doit être suivie d'un bloque d'instruction (Ex : les conditions, les boucles...)
+* block : 
+  * **0** : Si l'instruction est une instruction simple
+  * **1** : Si l'instruction doit être suivie d'un bloque d'instruction (Ex : les conditions, les boucles...)
+  * **2** : Si l'instruction est une condition avec un bloque "sinon"
 * TODO : 
  * Voir pour un système de balise permettant de définir des champs éditables dans le nom de l'instruction
 
