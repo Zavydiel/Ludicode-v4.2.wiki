@@ -19,9 +19,13 @@
 
 ## Balises
 * Dans le nom de l'instruction :
+  * **%v[min,max]%** : Sera remplacé par un spinner dont la valeur est défini dans intervalle min et max.
+  * **%c[element:valeur,element2:valeur2]%** : Sera remplacé par une combobox d’éléments 
 
 * Dans le code de l'instruction :
-  * **%line%** Sera remplacé par le n° de la ligne (utile pour faire des variables uniques)
+  * **%line%**  : Sera remplacé par le n° de la ligne (utile pour faire des variables uniques)
+  * **%v%**  : Sera remplacé par la valeur du spinner de l'instruction (il faut que la balise %v[m-m]% soit dans le nom de l'instruction)
+  * **%c%** : Sera remplacé par la valeur de la combobox
 
 ## Code Source
 [InstructionResource.java](https://github.com/Zavydiel/Ludicode-v4.2/blob/master/src/main/java/fr/iutinfo/resources/InstructionResource.java)
